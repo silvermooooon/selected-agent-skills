@@ -8,15 +8,17 @@
 | ffmpeg-skill | https://github.com/kajisho5/ffmpeg-skill | v4.40.9 | 7d7c17b031631308c8a0aaefbd5b3e3211b62930 | 本地 FFmpeg 视频剪辑 Skill；探针测量 → 剪辑 → 复核 |
 | stitch-skills | https://github.com/google-labs-code/stitch-skills | 无 tag（分支 main） | 7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a | Stitch MCP 配套 Skill 集合；界面设计转 React / React Native 组件 |
 | capsule-button-design | 自制 Skill；来源：抖音 Mepo《为什么 99% 的 AI 都会把胶囊的设计搞错》 | — | — | 胶囊按钮图标圆心居中与圆角边距补偿规则、自检清单 |
+| clean-card-shadow-design | 自制 Skill；来源：抖音 Mepo《为什么 99% 的 AI 做的卡片阴影都脏脏的？》 | — | — | 卡片多层柔影、模糊与透明度分配、环境色匹配规则、CSS 参考与自检清单 |
 
 ## 收录日期
-2026-12-07（UTC+8）
+2026-12-09（UTC+8）
 
 ## 目录结构
 - `skills/modern-web-guidance/`
 - `skills/ffmpeg-skill/`
 - `skills/stitch-skills/`
 - `skills/capsule-button-design/`
+- `skills/clean-card-shadow-design/`
 
 ## 说明
 - 各 Skill 的版权与许可证以上游仓库 `LICENSE` 为准。
